@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+#Author: a1
+#win32.exe
+#Rating=1-5
+export PW_WINE_USE="PROTON_LG_10-28"
+export PW_PREFIX_NAME="DEFAULT"
+export PORTPROTON_NAME="win32"
+export FILE_DESCRIPTION=""
+export FILE_SHA256SUM="6411fbaa1bedb373b31ee839f2c34fea5f8095d74a8cb7d5c57082eb792369f5"
+export PW_VULKAN_USE="6"

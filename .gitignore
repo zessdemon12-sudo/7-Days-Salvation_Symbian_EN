@@ -1,0 +1,27 @@
+# Large emulator runtimes, AppImages, and sysroots (exceed GitHub 100 MB limit)
+eka2l1/
+tools/
+2nd build/runtime/sysroot/
+2nd build/runtime/bin/
+2nd build/runtime/vita3k/Vita3K-x86_64.AppImage
+2nd build/runtime/vita3k/vita_home/cache/
+2nd build/runtime/vita3k/vita_home/share/
+2nd build/save/
+
+# Nested upstream git repositories
+Soft3D-RE/
+Hebdomad/
+ensymble/
+
+# Extracted game archives & original SIS installer
+extracted/
+*.sis
+
+# Local user/runtime state & temporary captures
+2nd build/runtime/vita3k/vita_home/config/pulse/
+.wine/
+.cache/
+.config/
+.local/
+*.xwd
+*.log

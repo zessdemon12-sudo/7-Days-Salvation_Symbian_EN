@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=7 Days Salvation (Modern SDL3 Engine)
+Comment=7 Days Salvation - Hebdomad: Seven Vigils Modern Engine Reimplementation
+Exec=/media/a1/game p/7-Days-Salvation_Symbian_EN/2nd build/7days_salvation_sdl3
+Path=/media/a1/game p/7-Days-Salvation_Symbian_EN/2nd build
+Icon=/media/a1/game p/7-Days-Salvation_Symbian_EN/2nd build/icon.png
+Terminal=false
+Categories=Game;ActionGame;
+StartupNotify=true
